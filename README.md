@@ -7,6 +7,17 @@ This project analyzes over 100,000 Spotify tracks to identify audio characterist
 Investigate whether audio features such as danceability, energy, tempo, valence, and acousticness can predict Spotify track popularity.
 
 ---
+## Key Takeaways
+
+- **Audio characteristics provide valuable insights into music popularity.** The Random Forest Classification model achieved 77% accuracy in distinguishing between high- and low-popularity tracks.
+
+- **Music popularity cannot be fully explained by audio features alone.** External factors such as artist recognition, marketing efforts, playlist placement, and social media trends may also influence track popularity.
+
+- **Predictive analytics has potential business applications in the music industry.** These insights could support music marketing, artist development, content strategy, and a better understanding of listener preferences.
+
+- **Future improvements** could include incorporating artist-level data, streaming trends, and listener engagement metrics to develop a more comprehensive predictive model.
+
+---
 
 ## Dataset Description
 
